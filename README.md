@@ -20,7 +20,7 @@ O usuário responde duas perguntas e o programa recomenda o carro ideal.
 ## O que eu fiz
 
 - **Toda a lógica em JavaScript** (`projeto.js`): entrada de dados com `prompt`, variáveis, condicionais `if / else if / else` e operador `&&`.
-- A interface em HTML e CSS (`index.html` e `style.css`) foi feita com auxílio de IA, porque meu foco de estudo é lógica e back-end.
+- A interface em HTML e CSS (`index.html` e `style.css`) foi feita com auxílio de IA, porque o foco do projeto foi a lógica e o back-end.
 
 ## 🔗 Teste o projeto
 
