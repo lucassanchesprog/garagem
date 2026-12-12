@@ -1,5 +1,5 @@
 function iniciar() {
-    let nome = prompt('Bem vindo(a) à Garagem! Qual é o seu nome');
+    let nome = prompt('Bem vindo(a) à Garagem! Qual é o seu nome?');
     alert(`Olá,${nome}!`);
 
     let pergunta1 = prompt('Você prefere velocidade ou conforto?');
