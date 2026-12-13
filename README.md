@@ -24,7 +24,7 @@ O usuário responde duas perguntas e o programa recomenda o carro ideal.
 
 ## 🔗 Teste o projeto
 
-👉 [Clique aqui para testar o Garagem](https://lucassanchesprog.github.io/garagem/)
+👉 [Clique aqui para testar o Garagem](https://lucassanchesprog.github.io/garagem/?v=2)
 
 ## Tecnologias
 
